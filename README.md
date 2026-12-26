@@ -16,7 +16,7 @@
 ## 〔 Now Playing 〕
 
 <!-- 3. Spotify Now Playing -->
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=a5owq0a76wx7po5j9fm5qbh0m&cover_image=true&theme=default&show_offline=false&background_color=000000&interchange=false&profanity=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=a5owq0a76wx7po5j9fm5qbh0m&redirect=true)
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=a5owq0a76wx7po5j9fm5qbh0m&cover_image=true&theme=default&show_offline=false&background_color=384e5c&interchange=false&profanity=false&hide_remaster=false&bar_color=ff75b8&bar_color_cover=true)](https://spotify-github-profile.kittinanx.com/api/view?uid=a5owq0a76wx7po5j9fm5qbh0m&redirect=true)
 
 ---
 
