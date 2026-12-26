@@ -61,12 +61,6 @@ mode    : 基本上都在掛機，工作時候不要吵我
 
 ---
 
-## 〔 Find Me 〕
-
-[![Instagram](https://img.shields.io/badge/@hwcxx__xue__-%23E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/hwcxx_xue_)
-[![Email](https://img.shields.io/badge/jaymoda88@gmail.com-%23EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jaymoda88@gmail.com)
-
----
 
 <div align="center">
 <sub>// where music meets code //</sub>
